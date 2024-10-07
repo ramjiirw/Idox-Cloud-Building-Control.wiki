@@ -9,13 +9,20 @@ https://gb-build-idoxtest.tascomi.com/
 
 ### Idox Cloud Training User Logins
 
-trainiw01 	 
+trainiw01 
+	 
 trainiw02
+
 trainiw03
+
 trainiw04
+
 trainiw05
+
 trainiw06
+
 trainiw07
+
 trainiw08
 
 Password: pass5577
