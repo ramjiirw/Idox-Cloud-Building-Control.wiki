@@ -23,6 +23,9 @@ https://gb-build-idoxtest.tascomi.com/
 
 ![image](https://github.com/user-attachments/assets/a3828fc4-f79b-4734-86cd-64d478a23438)
 
+## COMMS Codes
+
+
 ## Smarty Codes
 
 https://www.smarty.net/docs/en/language.modifier.date.format.tpl
