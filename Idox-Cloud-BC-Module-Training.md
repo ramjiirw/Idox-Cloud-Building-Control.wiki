@@ -1,6 +1,5 @@
 ## Course Profile
 
-https://github.com/ramjiirw/Idox-Cloud-Training-Environment-Form/wiki/Idox-Cloud-Training-Environment-Form
 
 ![image](https://github.com/user-attachments/assets/34cb4e74-41d3-4cb3-a604-b7d286c9f31f)
 ![image](https://github.com/user-attachments/assets/af8161b1-fb3f-48fe-9b31-da2bf0bddb2a)
