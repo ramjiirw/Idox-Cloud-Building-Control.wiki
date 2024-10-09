@@ -1,3 +1,10 @@
+## Idox Cloud Training Environment Form
+
+**Please note the section(s) in yellow**
+
+[32872-Idox Cloud Training Environment-Training Environment Form 2024-10.pdf](https://github.com/user-attachments/files/17305605/32872-Idox.Cloud.Training.Environment-Training.Environment.Form.2024-10.pdf)
+
+
 ## Course Profile
 
 ![image](https://github.com/user-attachments/assets/ef624ed6-8257-4e8b-8d28-20b994c7cb28)
