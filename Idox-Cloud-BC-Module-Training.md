@@ -1,6 +1,6 @@
 ## Idox Cloud Training Environment Form
 
-https://github.com/ramjiirw/Idox-Cloud-Training-Environment-Form/wiki/Idox-Cloud-Training-Environment-Form
+[32872-Idox Cloud Training Environment-Training Environment Form 2024-10.pdf](https://github.com/user-attachments/files/17305605/32872-Idox.Cloud.Training.Environment-Training.Environment.Form.2024-10.pdf)
 
 ## Course Profile
 
