@@ -69,8 +69,9 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 
 **IF Empty Agent or Applicant and Address**  <br>
 
-{if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}
-{$ApplicationArr.Agent->formatted_display_address}{else}{$ApplicationArr.Applicant->contact_name} {$ApplicationArr.Applicant->formatted_display_address}{/if}  <br><br>
+{if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}  <br>
+{$ApplicationArr.Agent->formatted_display_address}{else}{$ApplicationArr.Applicant->contact_name}  <br> 
+{$ApplicationArr.Applicant->formatted_display_address}{/if}  <br><br>
 
 **IF Conditional Operators =**  <br>
 
