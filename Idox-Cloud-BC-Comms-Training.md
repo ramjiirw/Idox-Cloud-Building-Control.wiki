@@ -62,6 +62,10 @@ Formatted Today's Date: {$smarty.now|date_format:"%e %B %Y"}  <br>
 Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:"%e %B %Y"}  <br>
 Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:"%e %B %Y"}  <br><br>
 
+**Other Date Formatting Examples**  <br><br>
+![image](https://github.com/user-attachments/assets/2b26a6b5-4698-4703-93e7-c364c79c5756)
+
+
 ## Conditional Smarty Codes  <br>
 
 **IF Empty Agent or Applicant**  <br>
