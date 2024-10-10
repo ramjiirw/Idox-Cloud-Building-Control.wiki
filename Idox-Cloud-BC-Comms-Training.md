@@ -61,6 +61,18 @@ Formatted Today's Date: {$smarty.now|date_format:"%e %B %Y"}  <br>
 Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}  <br>
 Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:”%e %B %Y”}  <br><br>
 
-### Conditional Smarty Codes
+### Conditional Smarty Codes  <br>
 
-## Smarty Loops/Repeats
+IF Empty Agent or Applicant: {if !empty($ApplicationArr.Agent->surname}{$ApplicationArr.Agent->contact_name}{else}{$ApplicationArr.Applicant->contact_name}{/if}  <br><br>
+
+IF Empty Agent or Applicant and Address: {if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}
+{$ApplicationArr.Agent->formatted_display_address}{else}{$ApplicationArr.Applicant->contact_name}
+{$ApplicationArr.Applicant->formatted_display_address}{/if}  <br><br>
+
+IF Conditional Operators =: {if $ApplicationArr.DecisionStatus->name =="Completed"}Your Application is at the Completed Decsion Status{else}Your application is till open and not yet had its completion{/if}  <br><br>
+
+IF Conditional Operators Nesting: {if $ApplicationArr.DecisionStatus->name =="Approval"}This is now approved{elseif $ApplicationArr.DecisionStatus->name =="Cancelled"}Text Two{elseif $ApplicationArr.DecisionStatus->name =="Valid"}Text Three{else}No match text{/if}  <br><br>
+
+
+
+### Smarty Loops/Repeats   <br>
