@@ -73,7 +73,7 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 {$ApplicationArr.Agent->formatted_display_address}{else}{$ApplicationArr.Applicant->contact_name}  <br> 
 {$ApplicationArr.Applicant->formatted_display_address}{/if}  <br><br>
 
-**IF Conditional Operators =**  <br>
+**IF Conditional Operators**  <br>
 
 {if $ApplicationArr.DecisionStatus->name =="Completed"}Your Application is at the Completed Decision Status{else}Your application is still open and not yet had its completion{/if}  <br><br>
 
