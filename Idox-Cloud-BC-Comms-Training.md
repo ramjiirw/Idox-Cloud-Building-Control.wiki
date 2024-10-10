@@ -37,16 +37,25 @@ Please download this document in time for your training. Ensure you can access i
 
 Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
 Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
-Application Reference: {$ApplicationArr.application_number}  <br>
+
+Application Reference: {$ApplicationArr.application_number}  <br><br>
+
 Officer: {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
 Officer Phone: {$ApplicationArr.surveyors_telephone_number}  <br>
 Officer Email: {$ApplicationArr.surveyor_email}  <br><br>
+
 Today's Date: {$smarty.now}  <br><br>
+
 Site Address: {$ApplicationArr.Applicant->formatted_display_address}  <br>
 Description of Works: {$ApplicationArr.description}  <br><br>
+
 Valid Date: {$ApplicationArr.valid_date}  <br>
 Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
-Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}
 
+Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
+
+Date Formatting Today's Date: {$smarty.now|date_format:"%e %B %Y"}<br>
+Date Formatting Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}<br>
+Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:”%e %B %Y”}<br>
 
 
