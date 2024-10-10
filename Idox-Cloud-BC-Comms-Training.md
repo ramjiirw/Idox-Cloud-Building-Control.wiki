@@ -58,8 +58,8 @@ Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
 ## Smarty Codes: Date Formatting  <br>
 
 Formatted Today's Date: {$smarty.now|date_format:"%e %B %Y"}  <br>
-Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}  <br>
-Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:”%e %B %Y”}  <br><br>
+Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:"%e %B %Y"}  <br>
+Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:"%e %B %Y"}  <br><br>
 
 ## Conditional Smarty Codes  <br>
 
