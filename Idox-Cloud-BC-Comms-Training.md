@@ -40,6 +40,8 @@ Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
 Application Reference: {$ApplicationArr.application_number}  <br>
 Officer: {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
 Officer Phone: {$ApplicationArr.surveyors_telephone_number}  <br>
-Officer Email: {$ApplicationArr.surveyor_email}  <br>
-
-
+Officer Email: {$ApplicationArr.surveyor_email}  <br><br>
+Today's Date: {$smarty.now}  <br>
+Valid Date: {$ApplicationArr.valid_date}  <br>
+Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
+Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}
