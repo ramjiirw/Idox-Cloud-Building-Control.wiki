@@ -34,6 +34,7 @@ Please download this document in time for your training. Ensure you can access i
 
 ## COMMS Codes
 
+[Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17330969/Idox.Cloud.BC.Communication.Codes.xlsx)
 
 ## Smarty Codes
 
