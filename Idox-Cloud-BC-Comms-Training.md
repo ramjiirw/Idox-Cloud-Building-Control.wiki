@@ -51,7 +51,7 @@ Site Address: {$ApplicationArr.Applicant->formatted_display_address}  <br>
 Description of Works: {$ApplicationArr.description}  <br><br>
 
 Valid Date: {$ApplicationArr.valid_date}  <br>
-{$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br>
+Plan Checker: {$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br>
 Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
 
 Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
