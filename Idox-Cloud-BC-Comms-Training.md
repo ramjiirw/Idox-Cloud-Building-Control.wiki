@@ -25,9 +25,10 @@ https://gb-build-idoxtest.tascomi.com/
 
 ## COMMS Course Word Template
 
-Please download this document to your system to access and use during the training
+Please download this document in time for your training. Ensure you can access it during the training
 
-[BC Comms INIT Template.docx](https://github.com/user-attachments/files/17330715/BC.Comms.INIT.Template.docx)
+[BC Comms INIT Template.docx](https://github.com/user-attachments/files/17330821/BC.Comms.INIT.Template.docx)
+
 
 ## COMMS Examples
 
