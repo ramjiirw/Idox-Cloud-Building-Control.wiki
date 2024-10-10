@@ -56,7 +56,7 @@ Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
 
 Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
 
-**Date Formatting**  <br>
+### Smarty Codes: Date Formatting  <br>
 
 Formatted Today's Date: {$smarty.now|date_format:"%e %B %Y"}<br>
 Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}<br>
