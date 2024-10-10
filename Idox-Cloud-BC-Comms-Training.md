@@ -27,9 +27,7 @@ https://gb-build-idoxtest.tascomi.com/
 
 Please download this document to your system to access and use during the training
 
-
-[BC Comms INIT Template.docx](https://github.com/user-attachments/files/17330684/BC.Comms.INIT.Template.docx)
-
+[BC Comms INIT Template.docx](https://github.com/user-attachments/files/17330715/BC.Comms.INIT.Template.docx)
 
 ## COMMS Examples
 
