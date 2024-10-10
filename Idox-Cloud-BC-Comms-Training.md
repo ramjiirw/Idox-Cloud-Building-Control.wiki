@@ -35,7 +35,7 @@ Please download this document in time for your training. Ensure you can access i
 
 ## COMMS Examples
 
-**Smarty Codes**  <br>
+### Smarty Codes  <br>
 
 Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
 Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
