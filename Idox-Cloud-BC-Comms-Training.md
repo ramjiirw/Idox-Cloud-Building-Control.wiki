@@ -75,11 +75,11 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 
 **IF Conditional Operators =**  <br>
 
-{if $ApplicationArr.DecisionStatus->name =="Completed"}Your Application is at the Completed Decsion Status{else}Your application is till open and not yet had its completion{/if}  <br><br>
+{if $ApplicationArr.DecisionStatus->name =="Completed"}Your Application is at the Completed Decsion Status{else}Your applicaion is till open and not yet had its completion{/if}  <br><br>
 
 **IF Conditional Operators Nesting**  <br>
 
-{if $ApplicationArr.DecisionStatus->name =="Approval"}Your application has now been approved{elseif $ApplicationArr.DecisionStatus->name =="WC"}We have now updated your case to show as 'Commenced'{elseif $ApplicationArr.DecisionStatus->name =="Valid"}Your application has been made valid{else}No match text{/if}  <br><br>
+{if $ApplicationArr.DecisionStatus->name =="Approval"}This is now approved{elseif $ApplicationArr.DecisionStatus->name =="Cancelled"}Text Two{elseif $ApplicationArr.DecisionStatus->name =="Valid"}Text Three{else}No match text{/if  <br><br>
 
 
 
