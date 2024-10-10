@@ -23,6 +23,13 @@ https://gb-build-idoxtest.tascomi.com/
 
 ![image](https://github.com/user-attachments/assets/a3828fc4-f79b-4734-86cd-64d478a23438)
 
+## COMMS Course Word Template
+
+Please download to your system to access and use during the training
+
+[BC Comms INIT Template.docx](https://github.com/user-attachments/files/17330062/BC.Comms.INIT.Template.docx)
+
+
 ## COMMS Examples
 
 
