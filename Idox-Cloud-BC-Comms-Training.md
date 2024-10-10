@@ -14,26 +14,26 @@
 ![image](https://github.com/user-attachments/assets/4be31a10-4312-42aa-89f0-b796559067f5)
 
 
+
 ## Idox Cloud Training URL
 
 https://gb-build-idoxtest.tascomi.com/
+<br><br>
 
-
-## Idox Cloud Training User Logins
+## Idox Cloud Training User Logins  
 
 ![image](https://github.com/user-attachments/assets/a3828fc4-f79b-4734-86cd-64d478a23438)
-
+<br><br>
 ## COMMS Course Word Template
 
 Please download this document in time for your training. Ensure you can access it during the training
 
 [BC Comms Course Template.docx](https://github.com/user-attachments/files/17330842/BC.Comms.Course.Template.docx)
-
+<br><br>
 ## COMMS Codes
 
 [Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17330969/Idox.Cloud.BC.Communication.Codes.xlsx)
-
-
+<br><br>
 ## Smarty Codes  <br>
 
 Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
