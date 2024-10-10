@@ -29,13 +29,10 @@ Please download this document in time for your training. Ensure you can access i
 
 [BC Comms Course Template.docx](https://github.com/user-attachments/files/17330842/BC.Comms.Course.Template.docx)
 
-## COMMS Examples
-
-
 ## COMMS Codes
 
 [Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17330969/Idox.Cloud.BC.Communication.Codes.xlsx)
 
-## Smarty Codes
+## COMMS Examples
 
-https://www.smarty.net/docs/en/language.modifier.date.format.tpl
+
