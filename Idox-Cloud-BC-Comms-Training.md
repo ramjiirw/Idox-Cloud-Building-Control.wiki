@@ -35,6 +35,11 @@ Please download this document in time for your training. Ensure you can access i
 
 ## COMMS Examples
 
-Applicant Name: {$ApplicationArr.Applicant->contact_name} <br><br>
-Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}
+Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
+Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
+Application Reference: {$ApplicationArr.application_number}  <br>
+Officer: {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
+Officer Phone: {$ApplicationArr.surveyors_telephone_number}  <br>
+Officer Email: {$ApplicationArr.surveyor_email}  <br>
+
 
