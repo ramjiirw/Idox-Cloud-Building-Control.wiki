@@ -35,6 +35,8 @@ Please download this document in time for your training. Ensure you can access i
 
 ## COMMS Examples
 
+**Smarty Codes**  <br>
+
 Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
 Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
 
@@ -54,9 +56,10 @@ Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
 
 Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
 
-### Date Formatting
-Date Formatting Today's Date: {$smarty.now|date_format:"%e %B %Y"}<br>
-Date Formatting Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}<br>
-Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:”%e %B %Y”}<br>
+**Date Formatting**  <br>
+
+Formatted Today's Date: {$smarty.now|date_format:"%e %B %Y"}<br>
+Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}<br>
+Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:”%e %B %Y”}<br>
 
 
