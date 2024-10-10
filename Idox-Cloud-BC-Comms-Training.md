@@ -34,7 +34,7 @@ Please download this document in time for your training. Ensure you can access i
 [Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17330969/Idox.Cloud.BC.Communication.Codes.xlsx)
 
 
-### Smarty Codes  <br>
+## Smarty Codes  <br>
 
 Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
 Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
@@ -55,24 +55,32 @@ Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
 
 Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
 
-### Smarty Codes: Date Formatting  <br>
+## Smarty Codes: Date Formatting  <br>
 
 Formatted Today's Date: {$smarty.now|date_format:"%e %B %Y"}  <br>
 Formatted  Valid Date: {$ApplicationArr.valid_date|date_format:”%e %B %Y”}  <br>
 Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_format:”%e %B %Y”}  <br><br>
 
-### Conditional Smarty Codes  <br>
+## Conditional Smarty Codes  <br>
 
-IF Empty Agent or Applicant: {if !empty($ApplicationArr.Agent->surname}{$ApplicationArr.Agent->contact_name}{else}{$ApplicationArr.Applicant->contact_name}{/if}  <br><br>
+**IF Empty Agent or Applicant**  <br>
 
-IF Empty Agent or Applicant and Address: {if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}
+{if !empty($ApplicationArr.Agent->surname}{$ApplicationArr.Agent->contact_name}{else}{$ApplicationArr.Applicant->contact_name}{/if}  <br><br>
+
+**IF Empty Agent or Applicant and Address**  <br>
+
+{if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}
 {$ApplicationArr.Agent->formatted_display_address}{else}{$ApplicationArr.Applicant->contact_name}
 {$ApplicationArr.Applicant->formatted_display_address}{/if}  <br><br>
 
-IF Conditional Operators =: {if $ApplicationArr.DecisionStatus->name =="Completed"}Your Application is at the Completed Decsion Status{else}Your application is till open and not yet had its completion{/if}  <br><br>
+**IF Conditional Operators =**  <br>
 
-IF Conditional Operators Nesting: {if $ApplicationArr.DecisionStatus->name =="Approval"}This is now approved{elseif $ApplicationArr.DecisionStatus->name =="Cancelled"}Text Two{elseif $ApplicationArr.DecisionStatus->name =="Valid"}Text Three{else}No match text{/if}  <br><br>
+{if $ApplicationArr.DecisionStatus->name =="Completed"}Your Application is at the Completed Decsion Status{else}Your application is till open and not yet had its completion{/if}  <br><br>
+
+**IF Conditional Operators Nesting**  <br>
+
+{if $ApplicationArr.DecisionStatus->name =="Approval"}Your application has now been approved{elseif $ApplicationArr.DecisionStatus->name =="WC"}We have now updated your case to show as 'Commenced'{elseif $ApplicationArr.DecisionStatus->name =="Valid"}Your application has been made valid{else}No match text{/if}  <br><br>
 
 
 
-### Smarty Loops/Repeats   <br>
+## Smarty Loops/Repeats   <br>
