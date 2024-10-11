@@ -48,7 +48,7 @@ Officer Email: {$ApplicationArr.surveyor_email}  <br><br>
 
 Today's Date: {$smarty.now|date_format:"%D"}  <br><br>
 
-Site Address: {$ApplicationArr.Applicant->formatted_display_address}  <br>
+Site Address: {$ApplicationArr.Location->formatted_display_address}  <br>
 Description of Works: {$ApplicationArr.description}  <br><br>
 
 Valid Date: {$ApplicationArr.valid_date}  <br>
