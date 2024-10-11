@@ -47,10 +47,10 @@ Application Reference:  <br>
 
 Officer Name:  <br>
 {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
-Officer Mobile:  <br>
-{$ApplicationArr.surveyors_mobile_number}  <br>
 Officer Phone:  <br>
 {$ApplicationArr.surveyors_telephone_number}  <br>
+Officer Mobile:  <br>
+{$ApplicationArr.surveyors_mobile_number}  <br>
 Officer Email:  <br>
 {$ApplicationArr.surveyor_email}  <br><br>
 
@@ -62,9 +62,9 @@ Site Address:  <br>
 Description of Works:  <br>{$ApplicationArr.description}  <br><br>
 
 Valid Date:  <br>
-{$ApplicationArr.valid_date}  <br>
+{$ApplicationArr.valid_date}  <br><br>
 Plan Checker:  <br>
-{$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br>
+{$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br><br>
 Commencement Date:  <br>
 {$ApplicationArr.formatted_commencement_date}  <br><br>
 
