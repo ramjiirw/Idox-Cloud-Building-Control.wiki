@@ -28,8 +28,9 @@ https://gb-build-idoxtest.tascomi.com/
 
 Please download this document in time for your training. Ensure you can access it during the training
 
-[BC Comms Course Template.docx](https://github.com/user-attachments/files/17343484/BC.Comms.Course.Template.docx)
+[BC Comms Course Template.docx](https://github.com/user-attachments/files/17343707/BC.Comms.Course.Template.docx)
 <br><br>
+
 ## COMMS Codes Download
 
 [Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17343426/Idox.Cloud.BC.Communication.Codes.xlsx)
