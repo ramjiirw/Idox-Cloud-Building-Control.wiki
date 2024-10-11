@@ -44,21 +44,31 @@ Applicant Address: <br>
 
 Application Reference: {$ApplicationArr.application_number}  <br><br>
 
-Officer Name: {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
-Officer Mobile: {$ApplicationArr.surveyors_mobile_number}  <br>
-Officer Phone: {$ApplicationArr.surveyors_telephone_number}  <br>
-Officer Email: {$ApplicationArr.surveyor_email}  <br><br>
+Officer Name:  <br>
+{$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
+Officer Mobile:  <br>
+{$ApplicationArr.surveyors_mobile_number}  <br>
+Officer Phone:  <br>
+{$ApplicationArr.surveyors_telephone_number}  <br>
+Officer Email:  <br>
+{$ApplicationArr.surveyor_email}  <br><br>
 
-Today's Date: {$smarty.now|date_format:"%D"}  <br><br>
+Today's Date:  <br>
+{$smarty.now|date_format:"%D"}  <br><br>
 
-Site Address: {$ApplicationArr.Location->formatted_display_address}  <br>
-Description of Works: {$ApplicationArr.description}  <br><br>
+Site Address:  <br>
+{$ApplicationArr.Location->formatted_display_address}  <br>
+Description of Works:  <br>{$ApplicationArr.description}  <br><br>
 
-Valid Date: {$ApplicationArr.valid_date}  <br>
-Plan Checker: {$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br>
-Commencement Date: {$ApplicationArr.formatted_commencement_date}  <br><br>
+Valid Date:  <br>
+{$ApplicationArr.valid_date}  <br>
+Plan Checker:  <br>
+{$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br>
+Commencement Date:  <br>
+{$ApplicationArr.formatted_commencement_date}  <br><br>
 
-Fee Paid: {$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
+Fee Paid:  <br>
+{$FeeTotalsArr.overall_fee_total_inc_vat}  <br><br>
 
 ## Smarty Codes: Date Formatting  <br>
 e.g. 1 January 2025 <br>
