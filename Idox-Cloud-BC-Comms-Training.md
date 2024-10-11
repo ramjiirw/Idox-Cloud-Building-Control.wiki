@@ -24,11 +24,12 @@ https://gb-build-idoxtest.tascomi.com/
 
 ![image](https://github.com/user-attachments/assets/a3828fc4-f79b-4734-86cd-64d478a23438)
 <br><br>
+
 ## COMMS Course Word Template
 
 Please download this document in time for your training. Ensure you can access it during the training
 
-[BC Comms Course Template.docx](https://github.com/user-attachments/files/17343707/BC.Comms.Course.Template.docx)
+[BC Comms Course Template.docx](https://github.com/user-attachments/files/17343993/BC.Comms.Course.Template.docx)
 <br><br>
 
 ## COMMS Codes Download
