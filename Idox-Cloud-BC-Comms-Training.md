@@ -85,14 +85,8 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 **IF Empty Agent or Applicant and Address**  <br>
 
 {if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}  <br>
-{$ApplicationArr.agent_house_name_or_number} {$ApplicationArr.agent_street_name}  <br>
-{$ApplicationArr.agent_town}  <br>
-{$ApplicationArr.agent_county}  <br>
-{$ApplicationArr.agent_postcode}{else}{$ApplicationArr.Applicant->contact_name}  <br>
-{$ApplicationArr.applicant_house_name_or_number} {$ApplicationArr.applicant_street_name}  <br>
-{$ApplicationArr.applicant_town}  <br>
-{$ApplicationArr.applicant_county}  <br>
-{$ApplicationArr.applicant_postcode}  <br>
+{$ApplicationArr.Agent->formatted_long_address}{else}{$ApplicationArr.Applicant->contact_name}  <br>
+{$ApplicationArr.Applicant->formatted_long_address}  <br>
 {/if}  <br><br>
 
 **IF Conditional Operators**  <br>
