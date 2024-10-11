@@ -42,7 +42,8 @@ Applicant Name: <br>
 Applicant Address: <br>
 {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
 
-Application Reference: {$ApplicationArr.application_number}  <br><br>
+Application Reference:  <br>
+{$ApplicationArr.application_number}  <br><br>
 
 Officer Name:  <br>
 {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
