@@ -92,7 +92,7 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 
 ## Smarty Loops/Repeats   <br>
 
-**Plan Assessment Paragraph Text (Create communication from Plan Assessments tab**   <br><br>
+**Plan Assessment Paragraph Text (Create communication from Plan Assessments tab)**   <br>
 
 {foreach from=$StandardPhrases item=StandardPhrase} {if !empty($StandardPhrase->StandardPhrase->code)}{$StandardPhrase->StandardPhrase->code}		{$StandardPhrase->standard_phrase_description}   <br>
 {/if}  <br>
