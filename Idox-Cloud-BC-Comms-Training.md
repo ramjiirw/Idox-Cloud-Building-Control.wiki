@@ -36,7 +36,8 @@ Please download this document in time for your training. Ensure you can access i
 
 [Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17346094/Idox.Cloud.BC.Communication.Codes.xlsx)
 <br><br>
-## Smarty Codes  <br>
+
+# Smarty Codes  <br>
 
 Applicant Name: <br>
 {$ApplicationArr.Applicant->contact_name} <br><br>
