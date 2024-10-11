@@ -58,7 +58,7 @@ Today's Date:  <br>
 {$smarty.now|date_format:"%D"}  <br><br>
 
 Site Address:  <br>
-{$ApplicationArr.Location->formatted_display_address}  <br>
+{$ApplicationArr.Location->formatted_display_address}  <br><br>
 Description of Works:  <br>{$ApplicationArr.description}  <br><br>
 
 Valid Date:  <br>
