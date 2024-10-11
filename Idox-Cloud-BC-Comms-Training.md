@@ -36,9 +36,10 @@ Please download this document in time for your training. Ensure you can access i
 <br><br>
 ## Smarty Codes  <br>
 
-Applicant Name: {$ApplicationArr.Applicant->contact_name} <br><br>
+Applicant Name: <br>
+{$ApplicationArr.Applicant->contact_name} <br><br>
 
-Applicant Address: <br><br>
+Applicant Address: <br>
 {$ApplicationArr.applicant_house_name_or_number}  <br>
 {$ApplicationArr.applicant_street_name}  <br>
 {$ApplicationArr.applicant_town}  <br>
@@ -79,7 +80,18 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 
 **IF Empty Agent or Applicant**  <br>
 
-{if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}{else}{$ApplicationArr.Applicant->contact_name}{/if}  <br><br>
+{if !empty($ApplicationArr.Agent->surname)}{$ApplicationArr.Agent->contact_name}
+{$ApplicationArr.agent_house_name_or_number}
+{$ApplicationArr.agent_street_name}
+{$ApplicationArr.agent_town}
+{$ApplicationArr.agent_county}
+{$ApplicationArr.agent_postcode}{else}{$ApplicationArr.Applicant->contact_name}
+{$ApplicationArr.applicant_house_name_or_number}
+{$ApplicationArr.applicant_street_name}
+{$ApplicationArr.applicant_town}
+{$ApplicationArr.applicant_county}
+{$ApplicationArr.applicant_postcode}
+{/if}  <br><br>
 
 **IF Empty Agent or Applicant and Address**  <br>
 
