@@ -94,8 +94,8 @@ Formatted Commencement Date: {$ApplicationArr.formatted_commencement_date|date_f
 
 **Plan Assessment Paragraph Text (Create communication from Plan Assessments tab**   <br><br>
 
-{foreach from=$StandardPhrases item=StandardPhrase} {if !empty($StandardPhrase->StandardPhrase->code)}{$StandardPhrase->StandardPhrase->code}		{$StandardPhrase->standard_phrase_description}
-{/if}
-{foreachelse}
-No phrases have been added to this assessment/inspection{/foreach}
+{foreach from=$StandardPhrases item=StandardPhrase} {if !empty($StandardPhrase->StandardPhrase->code)}{$StandardPhrase->StandardPhrase->code}		{$StandardPhrase->standard_phrase_description}   <br>
+{/if}  <br>
+{foreachelse}   <br>
+No phrases have been added to this assessment/inspection{/foreach}   <br>
 
