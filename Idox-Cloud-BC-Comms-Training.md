@@ -46,11 +46,11 @@ Application Reference:  <br>
 {$ApplicationArr.application_number}  <br><br>
 
 Officer Name:  <br>
-{$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
+{$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br><br>
 Officer Phone:  <br>
-{$ApplicationArr.surveyors_telephone_number}  <br>
+{$ApplicationArr.surveyors_telephone_number}  <br><br>
 Officer Mobile:  <br>
-{$ApplicationArr.surveyors_mobile_number}  <br>
+{$ApplicationArr.surveyors_mobile_number}  <br><br>
 Officer Email:  <br>
 {$ApplicationArr.surveyor_email}  <br><br>
 
