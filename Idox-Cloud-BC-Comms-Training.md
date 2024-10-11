@@ -37,7 +37,13 @@ Please download this document in time for your training. Ensure you can access i
 ## Smarty Codes  <br>
 
 Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
-Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
+Applicant Address: <br>
+{$ApplicationArr.applicant_house_name_or_number}  <br>
+{$ApplicationArr.applicant_street_name}  <br>
+{$ApplicationArr.applicant_town}  <br>
+{$ApplicationArr.applicant_county}  <br>
+{$ApplicationArr.applicant_postcode}  <br><br>
+
 
 Application Reference: {$ApplicationArr.application_number}  <br><br>
 
