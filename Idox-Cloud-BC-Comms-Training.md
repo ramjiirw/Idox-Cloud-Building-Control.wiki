@@ -36,8 +36,9 @@ Please download this document in time for your training. Ensure you can access i
 <br><br>
 ## Smarty Codes  <br>
 
-Applicant Name: {$ApplicationArr.Applicant->contact_name} <br>
-Applicant Address: <br>
+Applicant Name: {$ApplicationArr.Applicant->contact_name} <br><br>
+
+Applicant Address: <br><br>
 {$ApplicationArr.applicant_house_name_or_number}  <br>
 {$ApplicationArr.applicant_street_name}  <br>
 {$ApplicationArr.applicant_town}  <br>
