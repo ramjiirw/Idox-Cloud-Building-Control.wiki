@@ -42,11 +42,12 @@ Applicant Address: {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
 Application Reference: {$ApplicationArr.application_number}  <br><br>
 
 Officer: {$ApplicationArr.surveyors_firstname} {$ApplicationArr.surveyors_surname}  <br>
+
 Officer Phone: {$ApplicationArr.surveyors_telephone_number}  <br>
 Officer Email: {$ApplicationArr.surveyor_email}  <br><br>
 
 Today's Date: {$smarty.now|date_format:"%D"}  <br><br>
-
+Officer Phone: {$ApplicationArr.surveyors_mobile_number}  <br>
 Site Address: {$ApplicationArr.Applicant->formatted_display_address}  <br>
 Description of Works: {$ApplicationArr.description}  <br><br>
 
