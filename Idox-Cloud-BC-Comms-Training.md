@@ -4,11 +4,7 @@
 
 **Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>**
 
-<code style="color : red">you can add text here</code>
 
-test
-
-$${\color{red}Welcome} \space {\color{yellow}To } \space {\color{lightgreen}Github}$$ - the correct way to write \color{color-name}
 
 ![image](https://github.com/user-attachments/assets/ebcf2ee9-204b-4d78-a7f1-4885765d805f)
 ![image](https://github.com/user-attachments/assets/3e39bcd2-d028-43a7-95e8-12c5d16aad4b)
