@@ -72,7 +72,7 @@ Description of Works:  <br>{$ApplicationArr.description}  <br><br>
 
 Valid Date:  <br>
 {$ApplicationArr.valid_date}  <br><br>
-Plan Checker:  <br>
+Plan Checker/Assessor:  <br>
 {$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br><br>
 Commencement Date:  <br>
 {$ApplicationArr.formatted_commencement_date}  <br><br>
