@@ -44,12 +44,12 @@ Please download this document in time for your training. Ensure you can access i
 
 # Smarty Codes  <br>
 
-Applicant Name:  <br>
-{$ApplicationArr.Applicant->contact_name}  <br><br>
-
 Applicant Name & Address: <br>
 {$ApplicationArr.Applicant->contact_name}  <br>
 {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
+
+Applicant Name:  <br>
+{$ApplicationArr.Applicant->contact_name}  <br><br>
 
 Application Reference:  <br>
 {$ApplicationArr.application_number}  <br><br>
