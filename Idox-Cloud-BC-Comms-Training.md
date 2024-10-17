@@ -48,9 +48,6 @@ Applicant Name & Address: <br>
 {$ApplicationArr.Applicant->contact_name}  <br>
 {$ApplicationArr.Applicant->formatted_long_address}  <br><br>
 
-Applicant Name:  <br>
-{$ApplicationArr.Applicant->contact_name}  <br><br>
-
 Application Reference:  <br>
 {$ApplicationArr.application_number}  <br><br>
 
@@ -66,14 +63,19 @@ Officer Email:  <br>
 Today's Date:  <br>
 {$smarty.now|date_format:"%D"}  <br><br>
 
+Applicant Name:  <br>
+{$ApplicationArr.Applicant->contact_name}  <br><br>
+
 Site Address:  <br>
 {$ApplicationArr.Location->formatted_display_address}  <br><br>
 Description of Works:  <br>{$ApplicationArr.description}  <br><br>
 
 Valid Date:  <br>
 {$ApplicationArr.valid_date}  <br><br>
+
 Plan Checker/Assessor:  <br>
 {$ApplicationArr.assessors_firstname} {$ApplicationArr.assessors_surname}  <br><br>
+
 Commencement Date:  <br>
 {$ApplicationArr.formatted_commencement_date}  <br><br>
 
