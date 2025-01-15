@@ -27,8 +27,9 @@ https://gb-build-idoxtest.tascomi.com/
 
 ## Idox Cloud Training User Logins  
 
-![image](https://github.com/user-attachments/assets/a3828fc4-f79b-4734-86cd-64d478a23438)
-<br><br>
+![image](https://github.com/user-attachments/assets/1705d9da-558a-4b6e-a0ef-f3a7c2bb6caa)  <br><br>
+![image](https://github.com/user-attachments/assets/70dd0169-bd6b-451d-ae53-c787cbf98ae3)  <br><br>
+
 
 ## COMMS Course Word Template
 
