@@ -20,6 +20,7 @@ https://gb-build-idoxtest.tascomi.com/
 
 ## Idox Cloud Training User Logins
 
-![image](https://github.com/user-attachments/assets/8ca6b1ea-de2b-4262-95e7-8fbad25af219)
+![image](https://github.com/user-attachments/assets/1705d9da-558a-4b6e-a0ef-f3a7c2bb6caa)  <br><br>
+![image](https://github.com/user-attachments/assets/70dd0169-bd6b-451d-ae53-c787cbf98ae3)  <br><br>
 
 
