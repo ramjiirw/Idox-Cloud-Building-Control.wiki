@@ -23,16 +23,7 @@
 
 <b> https://www.smartsurvey.co.uk/s/IdoxTraining/ </b> 
 
-![image](https://github.com/user-attachments/assets/bf1d568c-7cb4-4252-aa94-a2a38f9e7b43)
-
-![image](https://github.com/user-attachments/assets/7c0e73d1-1d27-49e4-ac8c-276234e6236e)
-
-![image](https://github.com/user-attachments/assets/308c72a5-493f-4d15-9a2c-4c9d88e5965c)
-
 ![image](https://github.com/user-attachments/assets/9e1d0c10-909d-4ede-a24f-958d849da1b0)
-
-
-
 
 Course to select: **Idox Cloud Communications Training**   <br><br>
 
