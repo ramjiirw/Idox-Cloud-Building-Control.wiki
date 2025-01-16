@@ -28,7 +28,7 @@
 
 
 
-Course to select: **Idox Cloud Communications Training**   <br>
+Course to select: **Idox Cloud Communications Training**   <br><br>
 
 
 
