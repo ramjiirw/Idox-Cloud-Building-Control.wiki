@@ -27,6 +27,9 @@
 
 ![image](https://github.com/user-attachments/assets/7c0e73d1-1d27-49e4-ac8c-276234e6236e)
 
+![image](https://github.com/user-attachments/assets/308c72a5-493f-4d15-9a2c-4c9d88e5965c)
+
+
 
 Course to select: **Idox Cloud Communications Training**   <br><br>
 
