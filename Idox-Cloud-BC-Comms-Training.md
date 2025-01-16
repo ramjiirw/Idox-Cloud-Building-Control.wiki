@@ -21,7 +21,7 @@
 
 ## Course Evaluation
 
-**https://www.smartsurvey.co.uk/s/IdoxTraining/ **  <br>
+<b> https://www.smartsurvey.co.uk/s/IdoxTraining/ </b>  <br>
 
 
 ![image](https://github.com/user-attachments/assets/bf1d568c-7cb4-4252-aa94-a2a38f9e7b43)
