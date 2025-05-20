@@ -52,7 +52,7 @@ Please download this document in time for your training. Ensure you can access i
 
 Please download this document in time for your training. Ensure you can access it during the training
 
-[BC.Comms.Course.Template.Plain.txt](https://github.com/user-attachments/files/20327911/BC.Comms.Course.Template.Plain.txt)
+[BC Comms Course Template Plain.txt](https://github.com/user-attachments/files/20327957/BC.Comms.Course.Template.Plain.txt)
 <br><br>
 
 ## COMMS Codes Download
