@@ -47,6 +47,15 @@ Please download this document in time for your training. Ensure you can access i
 [BC Comms Course Template.docx](https://github.com/user-attachments/files/17343993/BC.Comms.Course.Template.docx)
 <br><br>
 
+
+## COMMS Course Plain Text Template
+
+Please download this document in time for your training. Ensure you can access it during the training
+
+[BC Comms Course Template Plain.txt](https://github.com/user-attachments/files/20327847/BC.Comms.Course.Template.Plain.txt)
+
+
+
 ## COMMS Codes Download
 
 [Idox Cloud BC Communication Codes.xlsx](https://github.com/user-attachments/files/17346094/Idox.Cloud.BC.Communication.Codes.xlsx)
